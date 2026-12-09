@@ -1,3 +1,19 @@
+<!-- repository-guide:start -->
+**opencodex**
+
+[English](https://github.com/remorser58/opencodex/blob/main/README.md) · [日本語](https://github.com/remorser58/opencodex/blob/main/readme/README.ja.md) · [한국어](https://github.com/remorser58/opencodex/blob/main/readme/README.ko.md) · [简体中文](https://github.com/remorser58/opencodex/blob/main/readme/README.zh-CN.md)
+
+opencodex translates between coding-client protocols and configured LLM providers, with streaming, tool-call handling and a local management dashboard.
+
+**日本語:** opencodex はコーディングツールと設定済み LLM プロバイダーの間でプロトコルを変換し、ストリーミング、ツール呼び出し、ローカル管理画面を提供します。
+
+**한국어:** opencodex는 코딩 도구와 설정한 LLM 제공자 사이의 프로토콜을 변환하고 스트리밍, 도구 호출과 로컬 관리 대시보드를 제공합니다.
+
+**简体中文:** opencodex 在编程客户端与已配置的 LLM 提供商之间转换协议，支持流式响应、工具调用和本地管理面板。
+
+This is [remorser58/opencodex](https://github.com/remorser58/opencodex), a public fork of [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex). Upstream credits, release links and licensing remain in the original documentation below.
+<!-- repository-guide:end -->
+
 <h3 align="center">make codex open!</h3>
 <p align="center"><b>Universal provider proxy for OpenAI Codex, Claude Code, Claude Desktop &amp; Grok Build</b><br>
 Two commands, and every one of them runs any LLM you point it at.</p>
